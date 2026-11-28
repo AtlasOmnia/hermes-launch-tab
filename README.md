@@ -1,6 +1,6 @@
 # LAUNCH — quick-launch tab for the Hermes desktop app
 
-A Hermes desktop plugin that adds a **LAUNCH** tab next to SESSIONS and BOTS. Each bot gets its own persistent quick chat: click a bot, talk, leave, and when you come back the same chat is still there. `/new` clears it and starts a fresh one.
+A Hermes desktop plugin that adds a **LAUNCH** tab next to SESSIONS and BOTS. It's a quick launcher: it lists the same bots as your BOTS tab, with the same names, avatars and folders, and clicking a bot starts a normal session with that bot (no Bot Mode needed). The session sticks around, so clicking that bot again later takes you right back to it. Type `/new` whenever you want a fresh session.
 
 ![LAUNCH tab (simulated screenshot)](docs/launch-screenshot.png)
 
@@ -8,15 +8,15 @@ A Hermes desktop plugin that adds a **LAUNCH** tab next to SESSIONS and BOTS. Ea
 
 ## What it does
 
-- **One persistent chat per bot.** LAUNCH remembers each bot's quick chat (per connection and profile) and reopens it. Chats for bots in other profiles are routed to that profile.
-- **Same folders as BOTS.** The list uses the folders from the BOTS tab, plus Unassigned and a collapsed Hidden section.
+- **One click to a session.** LAUNCH remembers the session it started for each bot (per connection and profile) and reopens it until you type `/new`. A bot from another profile gets its session in that profile.
+- **Looks like BOTS.** Same bots, avatars and folders as the BOTS tab, plus Unassigned and a collapsed Hidden section.
 - **Drag to arrange.** Drag a bot up or down within a folder, or into another folder (drop on a row or on the folder header). Keyboard moves are available too. Arranging in LAUNCH never changes BOTS' own data.
 - **A stable order.** The list starts out in BOTS' order, then stays exactly where you leave it. Activity, pins and reloads don't reorder it. New bots appear at the top of their folder, and a bot that comes back returns to its old place.
 - **Reset and Undo.** Reset takes a fresh copy of BOTS' current order. Undo puts your order back, including folder order and bots you filed into folders. If you changed the order in another window after the Reset, Undo keeps that newer order and tells you so.
 
 ## Install
 
-LAUNCH is a desktop plugin, so it's installed once for the Hermes desktop app and appears in every profile. It lists the same bots as your BOTS tab, and each bot's chat runs in that bot's own profile.
+LAUNCH is a desktop plugin, so it's installed once for the Hermes desktop app and appears in every profile. It lists the same bots as your BOTS tab, and each session it starts runs in that bot's own profile.
 
 **From GitHub (recommended):**
 
@@ -28,7 +28,7 @@ LAUNCH is a desktop plugin, so it's installed once for the Hermes desktop app an
 
 **Uninstall:** remove it on the Plugins page, or delete that folder and reload.
 
-The plugin ID is `hermes-quick-tab` (its first name was QUICK). Saved chats and your LAUNCH order are stored under that ID, so updating keeps them.
+The plugin ID is `hermes-quick-tab` (its first name was QUICK). The remembered sessions and your LAUNCH order are stored under that ID, so updating keeps them.
 
 **Requirements:** a Hermes desktop app recent enough to have the BOTS tab with folders. It was developed and tested against Hermes 0.23 on macOS.
 
@@ -48,7 +48,7 @@ The build is reproducible: building this tree gives the committed `dist/plugin.j
 | Path | What it is |
 |---|---|
 | `src/plugin-entry.mjs` | Registers the tab and pane with the desktop app |
-| `src/quick-core.mjs` | Persistent per-bot chat, `/new`, profile routing |
+| `src/quick-core.mjs` | Remembered per-bot session, `/new`, profile routing |
 | `src/roster.mjs`, `src/roster-adapter.mjs` | Bot list and liveness |
 | `src/bots-layout-read.mjs` | Read-only view of BOTS' folders |
 | `src/sections.mjs` | Ordering, folders, drag, Reset/Undo |
