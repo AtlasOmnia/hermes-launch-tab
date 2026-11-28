@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {
+      "name": "default",
+      "path": "/invented/hermes"
+    },
+    {
+      "name": "paper_crane",
+      "path": "/invented/hermes/profiles/paper_crane"
+    }
+  ],
+  "bot_mode_protocol": true,
+  "install_id": "invented-older-install"
+}

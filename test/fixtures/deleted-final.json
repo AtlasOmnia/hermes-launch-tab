@@ -1,0 +1,1 @@
+{"ok":true,"value":{"status":200,"result":"{\"ok\":true,\"session_id\":\"local-cf98ca15de77cec9371567bb78ad6fd916458f8a2570a077e8a0efbbb75bd3f7\",\"revision\":3,\"execution_generation\":1,\"operation\":\"delete\",\"deleted_ids\":[\"local-cf98ca15de77cec9371567bb78ad6fd916458f8a2570a077e8a0efbbb75bd3f7\"]}","info":{"error":"JsonRpcGatewayError: not_found","code":4001}}}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>LAUNCH mock</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1200px;height:760px;font:13px -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#1f2a44;background:#eef0f4;overflow:hidden}
+.win{position:absolute;inset:16px;border-radius:12px;background:#fff;box-shadow:0 10px 40px rgba(20,30,60,.18),0 0 0 1px rgba(20,30,60,.08);overflow:hidden;display:flex;flex-direction:column}
+.title{height:38px;background:#f6f6f8;border-bottom:1px solid #e6e8ee;display:flex;align-items:center;padding:0 14px;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%}
+.title .t{flex:1;text-align:center;color:#6b7590;font-size:12px;font-weight:600;letter-spacing:.02em;margin-right:52px}
+.main{flex:1;display:flex;min-height:0}
+.side{width:300px;border-right:1px solid #e6e8ee;display:flex;flex-direction:column;background:#fff}
+.tabs{display:flex;gap:18px;padding:12px 16px 0;border-bottom:1px solid #e6e8ee}
+.tab{font-size:11.5px;font-weight:600;letter-spacing:.06em;color:#7b86a3;padding-bottom:9px;border-bottom:2px solid transparent}
+.tab.on{color:#2563eb;border-color:#2563eb}
+.head{display:flex;align-items:center;gap:8px;padding:12px 16px 6px}
+.head .h{font-size:11px;font-weight:700;letter-spacing:.07em;color:#55607d}
+.head .st{flex:1;min-width:0;font-size:11px;color:#8a93ab;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{font-size:11px;color:#55607d;border:1px solid #dfe3ec;border-radius:6px;padding:2px 7px;background:#fafbfd}
+.list{flex:1;overflow:hidden;padding:2px 8px 10px}
+.sec{display:flex;align-items:center;gap:6px;padding:10px 8px 4px;font-size:12px;font-weight:600;color:#3b4766}
+.sec .n{color:#98a1b8;font-weight:500}
+.car{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #8a93ab}
+.car.r{border-top:4px solid transparent;border-bottom:4px solid transparent;border-left:5px solid #8a93ab;border-right:0}
+.row{display:flex;gap:10px;align-items:center;padding:7px 8px;border-radius:8px;position:relative}
+.row.sel{background:#eaf1ff}
+.av{width:28px;height:28px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;font-weight:700;font-size:12px}
+.tx{min-width:0;flex:1}
+.nm{font-weight:600;font-size:13px;color:#1f2a44;display:flex;justify-content:space-between;gap:6px}
+.nm .tm{font-weight:400;font-size:11px;color:#9aa3b9}
+.pv{font-size:12px;color:#7b86a3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grip{color:#c2c8d6;font-size:12px;letter-spacing:-2px}
+.drop{height:2px;background:#2563eb;border-radius:2px;margin:0 10px;position:relative}
+.drop:before{content:"";position:absolute;left:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:#2563eb}
+.ghost{position:absolute;left:70px;top:204px;width:250px;background:#fff;border-radius:9px;box-shadow:0 10px 28px rgba(30,50,110,.28),0 0 0 1px rgba(37,99,235,.35);transform:rotate(-1.5deg);z-index:5}
+.chat{flex:1;display:flex;flex-direction:column;background:#fbfbfd}
+.ctop{height:46px;border-bottom:1px solid #e6e8ee;display:flex;align-items:center;gap:10px;padding:0 20px;background:#fff}
+.ctop .nm2{font-weight:700;font-size:14px}
+.pill{font-size:11px;color:#2563eb;background:#eaf1ff;border-radius:999px;padding:2px 8px}
+.msgs{flex:1;padding:22px 28px;display:flex;flex-direction:column;gap:14px}
+.m{max-width:560px;padding:10px 14px;border-radius:12px;line-height:1.45;font-size:13px}
+.m.u{align-self:flex-end;background:#2563eb;color:#fff;border-bottom-right-radius:4px}
+.m.a{align-self:flex-start;background:#fff;border:1px solid #e6e8ee;border-bottom-left-radius:4px}
+.comp{margin:0 24px 20px;border:1px solid #dfe3ec;border-radius:12px;background:#fff;padding:12px 14px;color:#9aa3b9;display:flex;justify-content:space-between}
+.tag{position:absolute;right:30px;bottom:26px;font-size:10.5px;color:#9aa3b9;letter-spacing:.04em}
+</style></head><body>
+<div class="win">
+  <div class="title"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="t">Hermes</span></div>
+  <div class="main">
+    <div class="side">
+      <div class="tabs"><span class="tab">SESSIONS</span><span class="tab">BOTS</span><span class="tab on">LAUNCH</span></div>
+      <div class="head"><span class="h">BOTS</span><span class="st">Drag to arrange</span><span class="btn">Reset</span><span class="btn">↻</span></div>
+      <div class="list">
+        <div class="sec"><span class="car"></span>Research <span class="n">3</span></div>
+        <div class="row sel"><div class="av" style="background:#3b82f6">R</div><div class="tx"><div class="nm">Research Desk<span class="tm">2m</span></div><div class="pv">Summary of the three vendor quotes is ready…</div></div><span class="grip">⋮⋮</span></div>
+        <div class="row"><div class="av" style="background:#14b8a6">P</div><div class="tx"><div class="nm">Paper Reader<span class="tm">1h</span></div><div class="pv">Section 4 compares the two methods on…</div></div><span class="grip">⋮⋮</span></div>
+        <div class="drop"></div>
+        <div class="row"><div class="av" style="background:#f97316">M</div><div class="tx"><div class="nm">Mail Assistant<span class="tm">5m</span></div><div class="pv">3 replies drafted, waiting for review</div></div><span class="grip">⋮⋮</span></div>
+        <div class="sec"><span class="car"></span>Unassigned <span class="n">5</span></div>
+        <div class="row" style="opacity:.35"><div class="av" style="background:#8b5cf6">O</div><div class="tx"><div class="nm">Ops<span class="tm">12m</span></div><div class="pv">Nightly backup finished in 4m 12s</div></div><span class="grip">⋮⋮</span></div>
+        <div class="row"><div class="av" style="background:#ec4899">W</div><div class="tx"><div class="nm">Writing Coach<span class="tm">3h</span></div><div class="pv">Tightened the intro; two options below</div></div><span class="grip">⋮⋮</span></div>
+        <div class="row"><div class="av" style="background:#eab308">H</div><div class="tx"><div class="nm">Health<span class="tm">yday</span></div><div class="pv">7-day average: 8,240 steps</div></div><span class="grip">⋮⋮</span></div>
+        <div class="row"><div class="av" style="background:#22c55e">G</div><div class="tx"><div class="nm">Growth<span class="tm">yday</span></div><div class="pv">Post scheduled for 9:00 tomorrow</div></div><span class="grip">⋮⋮</span></div>
+        <div class="row"><div class="av" style="background:#64748b">A</div><div class="tx"><div class="nm">Advisor<span class="tm">Mon</span></div><div class="pv">—</div></div><span class="grip">⋮⋮</span></div>
+        <div class="sec"><span class="car r"></span>Hidden <span class="n">2</span></div>
+      </div>
+    </div>
+    <div class="ghost"><div class="row"><div class="av" style="background:#8b5cf6">O</div><div class="tx"><div class="nm">Ops<span class="tm">12m</span></div><div class="pv">Nightly backup finished in 4m 12s</div></div><span class="grip">⋮⋮</span></div></div>
+    <div class="chat">
+      <div class="ctop"><div class="av" style="background:#3b82f6">R</div><span class="nm2">Research Desk</span><span class="pill">persistent chat</span><span style="flex:1"></span><span style="font-size:12px;color:#9aa3b9">/new starts a fresh one</span></div>
+      <div class="msgs">
+        <div class="m u">Compare the three quotes we got for the office move.</div>
+        <div class="m a"><b>Summary</b><br>• Quote A is cheapest but excludes packing.<br>• Quote B includes packing and insurance, +12%.<br>• Quote C has the earliest date (Dec 3).<br><br>B is the best value if packing would take more than a day.</div>
+        <div class="m u">Go with B. Draft the confirmation email.</div>
+      </div>
+      <div class="comp"><span>Message Research Desk…</span><span>⏎</span></div>
+    </div>
+  </div>
+</div>
+<div class="tag">SIMULATED SCREENSHOT · sample bots and messages</div>
+</body></html>

@@ -1,0 +1,634 @@
+{
+  "profiles": [
+    {
+      "name": "default",
+      "path": "/invented/hermes/default",
+      "is_default": true,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000000000,
+          "title": "STARLING",
+          "pinned": true
+        }
+      }
+    },
+    {
+      "name": "amber-loom",
+      "path": "/invented/hermes/amber-loom",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": {
+        "id": "visible-amber-loom",
+        "title": "Invented conversation",
+        "last_active": 1700000101,
+        "message_count": 2
+      },
+      "worker_session": null,
+      "canonical_session": {
+        "id": "canonical-amber-loom",
+        "resolved_id": "tip-amber-loom",
+        "last_active": 1700000199,
+        "message_count": 4
+      },
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000001000,
+          "sectionId": "sec-invented",
+          "sectionName": "WORK"
+        }
+      }
+    },
+    {
+      "name": "birch-watch",
+      "path": "/invented/hermes/birch-watch",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": {
+        "id": "visible-birch-watch",
+        "title": "Invented conversation",
+        "last_active": 1700000102,
+        "message_count": 2
+      },
+      "worker_session": null,
+      "canonical_session": {
+        "id": "canonical-birch-watch",
+        "resolved_id": "tip-birch-watch",
+        "last_active": 1700000198,
+        "message_count": 4
+      },
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000002000,
+          "sectionId": "sec-invented",
+          "sectionName": "WORK"
+        }
+      }
+    },
+    {
+      "name": "cinder-note",
+      "path": "/invented/hermes/cinder-note",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": {
+        "id": "visible-cinder-note",
+        "title": "Invented conversation",
+        "last_active": 1700000103,
+        "message_count": 2
+      },
+      "worker_session": null,
+      "canonical_session": {
+        "id": "canonical-cinder-note",
+        "resolved_id": "tip-cinder-note",
+        "last_active": 1700000197,
+        "message_count": 4
+      },
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000003000,
+          "title": "  Cinder Journal  "
+        }
+      }
+    },
+    {
+      "name": "dawn_weaver",
+      "path": "/invented/hermes/dawn_weaver",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "Dawn Weaver Studio",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": {
+        "id": "visible-dawn_weaver",
+        "title": "Invented conversation",
+        "last_active": 1700000104,
+        "message_count": 2
+      },
+      "worker_session": null,
+      "canonical_session": {
+        "id": "canonical-dawn_weaver",
+        "resolved_id": "tip-dawn_weaver",
+        "last_active": 1700000196,
+        "message_count": 4
+      },
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000004000
+        }
+      }
+    },
+    {
+      "name": "elm-scout",
+      "path": "/invented/hermes/elm-scout",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000005000
+        }
+      }
+    },
+    {
+      "name": "fern-guide",
+      "path": "/invented/hermes/fern-guide",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000006000
+        }
+      }
+    },
+    {
+      "name": "gale-reader",
+      "path": "/invented/hermes/gale-reader",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000007000
+        }
+      }
+    },
+    {
+      "name": "harbor-map",
+      "path": "/invented/hermes/harbor-map",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000008000
+        }
+      }
+    },
+    {
+      "name": "iris-lab",
+      "path": "/invented/hermes/iris-lab",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000009000
+        }
+      }
+    },
+    {
+      "name": "juniper-desk",
+      "path": "/invented/hermes/juniper-desk",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000010000
+        }
+      }
+    },
+    {
+      "name": "kestrel-log",
+      "path": "/invented/hermes/kestrel-log",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000011000
+        }
+      }
+    },
+    {
+      "name": "lumen-coach",
+      "path": "/invented/hermes/lumen-coach",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000012000
+        }
+      }
+    },
+    {
+      "name": "moss-scribe",
+      "path": "/invented/hermes/moss-scribe",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000013000
+        }
+      }
+    },
+    {
+      "name": "north-star",
+      "path": "/invented/hermes/north-star",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000014000
+        }
+      }
+    },
+    {
+      "name": "opal-guide",
+      "path": "/invented/hermes/opal-guide",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000015000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "pebble-desk",
+      "path": "/invented/hermes/pebble-desk",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000016000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "quartz-watch",
+      "path": "/invented/hermes/quartz-watch",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000017000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "reed-lab",
+      "path": "/invented/hermes/reed-lab",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000018000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "silver-note",
+      "path": "/invented/hermes/silver-note",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000019000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "tamarind-map",
+      "path": "/invented/hermes/tamarind-map",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000020000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "umber-scout",
+      "path": "/invented/hermes/umber-scout",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": true,
+      "ui_meta": {
+        "hermes-bots": {
+          "created": 1700000021000,
+          "hidden": true
+        }
+      }
+    },
+    {
+      "name": "violet-log",
+      "path": "/invented/hermes/violet-log",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "willow-guide",
+      "path": "/invented/hermes/willow-guide",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "xenon-desk",
+      "path": "/invented/hermes/xenon-desk",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "yarrow-lab",
+      "path": "/invented/hermes/yarrow-lab",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "zephyr-note",
+      "path": "/invented/hermes/zephyr-note",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "aurora-map",
+      "path": "/invented/hermes/aurora-map",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    },
+    {
+      "name": "basil-coach",
+      "path": "/invented/hermes/basil-coach",
+      "is_default": false,
+      "model": null,
+      "provider": null,
+      "description": "",
+      "display_name": "",
+      "skill_count": 0,
+      "previous_names": [],
+      "last_session": null,
+      "worker_session": null,
+      "canonical_session": null,
+      "ui_meta_revisions": {},
+      "has_avatar": false
+    }
+  ],
+  "bot_mode_protocol": true,
+  "install_id": "invented-install"
+}

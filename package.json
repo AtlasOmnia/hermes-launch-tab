@@ -1,0 +1,16 @@
+{
+  "name": "hermes-launch-tab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node build/build.mjs"
+  },
+  "license": "Apache-2.0",
+  "description": "LAUNCH: persistent per-bot quick-chat tab for the Hermes desktop app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AtlasOmnia/hermes-launch-tab.git"
+  }
+}
